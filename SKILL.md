@@ -51,7 +51,7 @@ description: 恩恩的站位與鏡頭角度庫：把電影、劇場、攝影和�
 
 注意：荷蘭角很強烈，一支最多用一段；補幀時歪斜加移動容易有殘影，鏡頭要慢。
 
-## 四、池子 T3：身體朝向鏡頭（6 項）
+## 四、池子 T3：身體朝向鏡頭（7 項）
 
 劇場把演員身體對觀眾的角度分成幾級，這裡把「觀眾」換成「鏡頭」。
 
@@ -63,8 +63,15 @@ description: 恩恩的站位與鏡頭角度庫：把電影、劇場、攝影和�
 | 4 | 3/4 背面 | 看到大半個背和一點點臉頰輪廓 | `three-quarter back view, we see her back and the edge of her cheek as she faces into the scene` | 可以，最好用 |
 | 5 | 正背面 | 整個背對鏡頭，看著遠方 | `seen from directly behind, her back to the camera, gazing into the distance` | 可以，Boss 在她正前方 |
 | 6 | 背影凝望（Rückenfigur） | 人在前景背對鏡頭，觀眾跟她一起看向遠方 | `a lone figure seen from behind in the foreground, contemplating the colossal boss far ahead` | 可以，Boss 在畫面深處 |
+| 7 | **失落的側臉（profil perdu，首選）** | 身體背對鏡頭，頭轉得比身體多，看得到臉頰邊緣、鼻尖和睫毛輪廓 | `lost profile (profil perdu): her body turned away from the camera while her head turns further toward the boss, the edge of her cheek, nose tip and eyelashes visible` | 可以，Boss 遠處時首選 |
 
-**重點**：Boss 在遠處時，能同時拍到她的臉和 Boss 的角度只有 3（側面）、4（3/4 背面）；要拍正面或 3/4 正面，Boss 必須在近處，或鏡頭放在 Boss 身邊往回拍（反拍，見第五節 T4-9）。
+**重點**：Boss 在遠處時，能同時拍到她的臉和 Boss 的角度只有 3（側面）、4（3/4 背面）、7（失落的側臉）；要拍正面或 3/4 正面，Boss 必須在近處，或鏡頭放在 Boss 身邊往回拍（反拍，見第五節 T4-9）。
+
+**首選站位（2026-12-30 岡育看參考圖定的）**：第一次入鏡之後，Boss 在遠處時優先用這組，視線最清楚：
+- 恩恩在前景一側、佔畫面大一點（中景或中遠景，像過肩鏡頭裡的前景人物，dirty single），用 T3-7 失落的側臉。
+- Boss 在另一側的中遠景，**頭和眼睛正對她和鏡頭**，看得出在回瞪她。
+- 鏡頭在她肩膀高度，或只稍微低一點，視線是平的、直接連到 Boss；地面的線條（路、橋、石板）斜斜把眼睛帶向 Boss。
+- 英文：`camera at her shoulder height just behind her, she stands large in the foreground on one side of the frame in a lost profile, her body turned away while her head turns toward the boss, her cheek edge, nose tip and eyelashes visible, the colossal boss in the midground on the opposite side facing her and the camera, its eyes locked on hers, the ground lines leading diagonally from her to the boss`
 
 ## 五、池子 T4：恩恩與 Boss 的相對位置（10 項）
 
